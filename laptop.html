@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laptops</title>
+    <style>
+        body {
+            margin: 0;
+            background-color: #FFFFFF;
+            color: #1F1F1F;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 30px;
+            background-color: #F0F4FC;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo img {
+            height: 50px;
+            display: block;
+        }
+
+        .head {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+        }
+
+        .search {
+            border: 2px solid #ccc;
+            font-size: 15px;
+            padding: 7px;
+            border-radius: 6px;
+            background-color: rgba(241, 235, 235, 0.753);
+            min-width: 200px;
+        }
+
+        .button {
+            border: none;
+            padding: 9px 15px;
+            margin: 0;
+            font-size: 15px;
+            border-radius: 4px;
+            background-color: #0066CC;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .button:hover {
+            background-color: #0056b3;
+            box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+            transform: translateY(-2px);
+        }
+        
+        .head a {
+            text-decoration: none;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        .filters {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            align-items: center;
+            margin-top: 10px;
+        }
+
+        .filters select {
+            padding: 7px 10px;
+            border-radius: 6px;
+            border: 2px solid #ccc;
+            font-size: 15px;
+            background-color: rgba(241, 235, 235, 0.9);
+            color: #1F1F1F;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            min-width: 150px;
+            margin-bottom: 10px;
+        }
+
+        .filters select:hover {
+            border-color: #0066CC;
+            box-shadow: 0 0 6px rgba(0, 102, 204, 0.3);
+        }
+
+        .filters select:focus {
+            outline: none;
+            border-color: #0056b3;
+            box-shadow: 0 0 6px rgba(0, 86, 179, 0.4);
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .product-item {
+            border: 3px solid #F2F4F8;
+            text-align: center;
+            border-radius: 10px;
+            background-color: #F2F4F8;
+            color: #1C1C1C;
+            padding: 20px;
+            box-shadow: 0px 4px 5px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .product-item:hover { 
+            border-color: #C0C0C0;
+            background-color: #1A2B4C;
+            color: aliceblue;
+            box-shadow: 2px 4px 10px rgb(0, 0, 0);
+            transform: translateY(-8px) scale(1);
+        }
+
+        .product-item img {
+            width: 100%;
+            max-width: 250px;
+            height: auto;
+            margin: 0 auto 15px auto;
+        }
+        
+        .product-item h2 {
+            font-size: 1.2em;
+            margin: 0 0 10px 0;
+        }
+        
+        .product-item p {
+            font-size: 0.9em;
+            margin: 0 0 15px 0;
+            flex-grow: 1;
+        }
+
+        .product-item .view-product-btn {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: background-color 0.3s ease;
+        }
+        
+        .product-item .view-product-btn:hover {
+            background-color: #0056b3;
+        }
+
+        footer {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                justify-content: center;
+            }
+            .head {
+                justify-content: center;
+                width: 100%;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .head {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            
+            .search, .button {
+                width: 100%;
+                box-sizing: border-box;
+                text-align: center;
+            }
+
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <a href="home.php"><img src="hp.png" alt="logo"></a>
+        </div>
+        <div class="head">
+            <label>
+                <input type="text" placeholder="🔍What are you looking for?" class="search">
+            </label>
+            <a href="login.php" class="button">Login/Sign Up</a>
+            <a href="product.html" class="button">Products</a>
+            <a href="cart.html" class="button">Cart</a>
+            <a href="support.html" class="button support">Support</a>
+            <a href="faq.html" class="button">FAQ</a>
+        </div>
+    </header>
+    
+    <main>
+        <div class="filters">
+            <select id="processor-filter" onchange="applyFilters()">
+                <option value="">All Processors</option>
+                <option value="Intel Core i5">Intel Core i5</option>
+                <option value="Intel Core i7">Intel Core i7</option>
+                <option value="Intel Core i9">Intel Core i9</option>
+                <option value="AMD Ryzen 7 HS">AMD Ryzen 7 HS</option>
+                <option value="AMD Ryzen 9 HS">AMD Ryzen 9 HS</option>
+            </select>
+
+            <select id="ram-filter" onchange="applyFilters()">
+                <option value="">All RAM</option>
+                <option value="16GB">16GB</option>
+                <option value="32GB">32GB</option>
+            </select>
+
+            <select id="storage-filter" onchange="applyFilters()">
+                <option value="">All Storage</option>
+                <option value="512GB SSD">512GB SSD</option>
+                <option value="1TB SSD">1TB SSD</option>
+            </select>
+        </div>
+
+        <div id="laptop-grid" class="product-grid"></div>
+
+        <script src="laptop.js"></script>
+    </main>
+
+    <footer>
+        <h5>©2025 HP Development Company, L.P. The information contained herein is subject to change without notice.</h5>
+    </footer>
+</body>
+</html>

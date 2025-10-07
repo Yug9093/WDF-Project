@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support - HP Store</title>
+    <style>
+        body {
+            margin: 0;
+            background-color: #FFFFFF;
+            color: #1F1F1F;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 30px;
+            background-color: #F0F4FC;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo img {
+            height: 50px;
+            display: block;
+        }
+
+        .head {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+        }
+
+        .search {
+            border: 2px solid #ccc;
+            font-size: 15px;
+            padding: 7px;
+            border-radius: 6px;
+            background-color: rgba(241, 235, 235, 0.753);
+            min-width: 200px;
+        }
+
+        .button {
+            border: none;
+            padding: 9px 15px;
+            font-size: 15px;
+            border-radius: 4px;
+            background-color: #0066CC;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .button:hover {
+            background-color: #0056b3;
+            box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+            transform: translateY(-2px);
+        }
+        
+        .head a {
+            text-decoration: none;
+        }
+        .support-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-grow: 1;
+            padding: 20px;
+        }
+
+        .support-form {
+            background-color: white;
+            padding: 30px 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+            width: 100%;
+            max-width: 600px;
+        }
+        
+        .support-form h1 {
+            text-align: center;
+            color: #0066CC;
+            margin-bottom: 25px;
+        }
+        
+        .form-group {
+            margin-bottom: 15px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
+
+        input[type="text"], input[type="email"], textarea, select {
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 12px;
+            font-size: 1.1em;
+            margin-top: 10px;
+        }
+
+        footer {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="home.php"><img src="hp.png" alt="logo"></a>
+        </div>
+        <div class="head">
+            <label>
+                <input type="text" placeholder="🔍What are you looking for?" class="search">
+            </label>
+            <a href="login.php" class="button">Login/Sign Up</a>
+            <a href="product.html" class="button">Products</a>
+            <a href="cart.html" class="button">Cart</a>
+            <a href="support.html" class="button support">Support</a>
+            <a href="faq.html" class="button">FAQ</a>
+        </div>
+    </header>
+
+    <div class="support-container">
+        <form class="support-form">
+            <h1>We're here to help</h1>
+            <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Your Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="model">Select your product model</label>
+                <select id="model" name="model" required>
+                    <option value="" disabled selected>-- Please choose an option --</option>
+                    <option value="HP Pavilion">HP Pavilion</option>
+                    <option value="HP Envy">HP Envy</option>
+                    <option value="HP Spectre">HP Spectre</option>
+                    <option value="HP DeskJet Printer">HP DeskJet Printer</option>
+                    <option value="HP LaserJet Printer">HP LaserJet Printer</option>
+                    <option value="HP Omen">HP Omen</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="message">Describe your issue</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="button submit-btn">Submit Request</button>
+        </form>
+    </div>
+
+    <footer>
+        <h5>©2025 HP Development Company, L.P. The information contained herein is subject to change without notice.</h5>
+    </footer>
+</body>
+</html>

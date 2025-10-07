@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart - HP Store</title>
+    <style>
+        body {
+            margin: 0;
+            background-color: #FFFFFF;
+            color: #1F1F1F;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 30px;
+            background-color: #F0F4FC;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo img {
+            height: 50px;
+            display: block;
+        }
+
+        .head {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+        }
+
+        .search {
+            border: 2px solid #ccc;
+            font-size: 15px;
+            padding: 7px;
+            border-radius: 6px;
+            background-color: rgba(241, 235, 235, 0.753);
+            min-width: 200px;
+        }
+
+        .button {
+            border: none;
+            padding: 9px 15px;
+            font-size: 15px;
+            border-radius: 4px;
+            background-color: #0066CC;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .button:hover {
+            background-color: #0056b3;
+            box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+            transform: translateY(-2px);
+        }
+        
+        .head a {
+            text-decoration: none;
+        }
+
+        main {
+            padding: 20px;
+            max-width: 1000px;
+            margin: 20px auto;
+            width: 100%;
+            flex-grow: 1;
+            box-sizing: border-box;
+        }
+        
+        .cart-container {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+
+        .cart-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+
+        .cart-table th,
+        .cart-table td {
+            padding: 15px 10px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        .cart-table td:first-child {
+            text-align: left;
+        }
+
+        .cart-table th {
+            background-color: #f8f9fa;
+            font-weight: 600;
+        }
+
+        .cart-table input[type="number"] {
+            width: 60px;
+            padding: 5px;
+            text-align: center;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        
+        .cart-summary {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        
+        .total-amount {
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+
+        .buy-button {
+            background-color: #28a745;
+            color: white;
+            padding: 12px 30px;
+            font-size: 1.2em;
+        }
+        
+        .buy-button:hover {
+            background-color: #218838;
+        }
+
+        footer {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+            }
+            .cart-table-wrapper {
+                overflow-x: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <a href="home.php"><img src="hp.png" alt="logo"></a>
+        </div>
+        <div class="head">
+            <label>
+                <input type="text" placeholder="🔍What are you looking for?" class="search">
+            </label>
+            <a href="login.php" class="button">Login/Sign Up</a>
+            <a href="product.html" class="button">Products</a>
+            <a href="cart.html" class="button">Cart</a>
+            <a href="support.html" class="button support">Support</a>
+            <a href="faq.html" class="button">FAQ</a>
+        </div>
+    </header>
+
+    <main>
+        <div class="cart-container">
+            <h2 style="text-align: center; margin-bottom: 25px;">Your Shopping Cart</h2>
+            <div class="cart-table-wrapper">
+                <table class="cart-table">
+                    <thead>
+                        <tr>
+                            <th style="text-align: left;">Item</th>
+                            <th>Price</th>
+                            <th>Quantity</th>
+                            <th>Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>HP Omen Laptop</td>
+                            <td>₹1,27,000</td>
+                            <td><input type="number" value="1" min="1"></td>
+                            <td>₹1,27,000</td>
+                        </tr>
+                        <tr>
+                            <td>HyperX Gaming Mouse</td>
+                            <td>₹1,000</td>
+                            <td><input type="number" value="1" min="1"></td>
+                            <td>₹1,000</td>
+                        </tr>
+                        <tr>
+                            <td>HP Gaming Keyboard</td>
+                            <td>₹2,500</td>
+                            <td><input type="number" value="1" min="1"></td>
+                            <td>₹2,500</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="cart-summary">
+                <span class="total-amount">Total: ₹1,30,500</span>
+                <a href="gateway.html" class="button buy-button">Proceed to Buy</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <h5>©2025 HP Development Company, L.P. The information contained herein is subject to change without notice.</h5>
+    </footer>
+</body>
+</html>

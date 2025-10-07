@@ -1,0 +1,86 @@
+[
+  {
+    "id": "laptop1",
+    "name": "HP Envy x360 35.6 cm (14) 2-in-1 Laptop 14-fc0078TU, Blue",
+    "info": "Premium lightweight convertible laptop enhanced by AI with theatre-like audio and Intel® Evo™ platform.",
+    "price": 79999,
+    "image": "laptop1.jpeg",
+    "link": "laptop1.html",
+    "specs": {
+      "processor": "Intel Core i5",
+      "ram": "16GB",
+      "storage": "512GB SSD"
+    },
+    "category": "laptop"
+  },
+  {
+    "id": "laptop2",
+    "name": "HP Spectre x360 35.6 cm (14) 2-in-1 Laptop 14-eu0558TU, Blue",
+    "info": "World's most adaptive laptop convertible PCs with built-in AI technology. The latest & greatest technology.",
+    "price": 89999,
+    "image": "laptop2.jpeg",
+    "link": "laptop2.html",
+    "specs": {
+      "processor": "Intel Core i7",
+      "ram": "32GB",
+      "storage": "1TB SSD"
+    },
+    "category": "laptop"
+  },
+  {
+    "id": "laptop3",
+    "name": "HP OMEN 40.9 cm (16.1) Gaming Laptop 16-xd0020AX, Black",
+    "info": "Maximize gaming power with the OMEN range featuring a large display for the most immersive gaming experience.",
+    "price": 124999,
+    "image": "laptop3.jpeg",
+    "link": "laptop3.html",
+    "specs": {
+      "processor": "AMD Ryzen 7 HS",
+      "ram": "16GB",
+      "storage": "1TB SSD"
+    },
+    "category": "laptop"
+  },
+  {
+    "id": "laptop2",
+    "name": "HP Spectre x360 35.6 cm (14) 2-in-1 Laptop 14-bu0558BU, Black",
+    "info": "World's most adaptive laptop convertible PCs with built-in AI technology. The latest & greatest technology.",
+    "price": 99999,
+    "image": "laptop2.jpeg",
+    "link": "laptop2.html",
+    "specs": {
+      "processor": "Intel Core i9",
+      "ram": "32GB",
+      "storage": "1TB SSD"
+    },
+    "category": "laptop"
+  },
+  {
+    "id": "laptop3",
+    "name": "HP OMEN 40.9 cm (16.1) Gaming Laptop 16-xd0040GX, Grey",
+    "info": "Maximize gaming power with the OMEN range featuring a large display for the most immersive gaming experience.",
+    "price": 144999,
+    "image": "laptop3.jpeg",
+    "link": "laptop3.html",
+    "specs": {
+      "processor": "AMD Ryzen 9 HS",
+      "ram": "32GB",
+      "storage": "1TB SSD"
+    },
+    "category": "laptop"
+  },
+  {
+    "id": "laptop1",
+    "name": "HP Envy x360 35.6 cm (14) 2-in-1 Laptop 14-fc0078SU, Silver",
+    "info": "Premium lightweight convertible laptop enhanced by AI with theatre-like audio and Intel® Evo™ platform.",
+    "price": 89999,
+    "image": "laptop1.jpeg",
+    "link": "laptop1.html",
+    "specs": {
+      "processor": "Intel Core i7",
+      "ram": "16GB",
+      "storage": "512GB SSD"
+    },
+    "category": "laptop"
+  }  
+]

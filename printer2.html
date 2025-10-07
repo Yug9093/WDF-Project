@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Printer 2</title>
+    <style>
+        body {
+            margin: 0;
+            background-color: #FFFFFF;
+            color: #1F1F1F;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 30px;
+            background-color: #F0F4FC;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo img {
+            height: 50px;
+            display: block;
+        }
+
+        .head {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+        }
+
+        .search {
+            border: 2px solid #ccc;
+            font-size: 15px;
+            padding: 7px;
+            border-radius: 6px;
+            background-color: rgba(241, 235, 235, 0.753);
+            min-width: 200px;
+        }
+
+        .button {
+            border: none;
+            padding: 9px 15px;
+            font-size: 15px;
+            border-radius: 4px;
+            background-color: #0066CC;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .button:hover {
+            background-color: #0056b3;
+            box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+            transform: translateY(-2px);
+        }
+        
+        .head a {
+            text-decoration: none;
+        }
+
+        main {
+            padding: 20px 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .product-details {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: flex-start;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .product-info h2 {
+            font-size: 1.8em;
+            margin-top: 0;
+        }
+        
+        .product-info h3 {
+            font-weight: 500;
+            color: #555;
+        }
+
+        .product-features {
+            list-style: none;
+            padding-left: 0;
+            margin: 20px 0;
+        }
+        
+        .product-features li {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .price {
+            font-size: 2em;
+            font-weight: bold;
+            color: #1A2B4C;
+            margin: 20px 0;
+        }
+
+        .add-to-cart-btn {
+            font-size: 1.2em;
+            color: white;
+            background-color: #007bff;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: 0.3s ease;
+        }
+
+        .add-to-cart-btn:hover {
+            background-color: #0056b3;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        footer {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 900px) {
+            .product-details {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .head {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            .search, .button {
+                width: 100%;
+                box-sizing: border-box;
+                text-align: center;
+            }
+            main {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <a href="home.php"><img src="hp.png" alt="logo"></a>
+        </div>
+        <div class="head">
+            <label>
+                <input type="text" placeholder="🔍What are you looking for?" class="search">
+            </label>
+            <a href="login.php" class="button">Login/Sign Up</a>
+            <a href="product.html" class="button">Products</a>
+            <a href="cart.html" class="button">Cart</a>
+            <a href="support.html" class="button support">Support</a>
+            <a href="faq.html" class="button">FAQ</a>
+        </div>
+    </header>
+
+    <main>
+        <div class="product-details">
+            <div class="product-image">
+                <img src="printer2.jpeg" alt="printer2">
+            </div>
+            <div class="product-info">
+                <h2>HP Smart Tank 675 Wi Fi All-in-One Printer Duplexer</h2>
+                <h3>Simplify at-home printing with two-sided printing and up to 8000 color or 12000 black</h3>
+                <hr>
+                <ul class="product-features">
+                    <li>A4 Colour Smart Tank All-in-One Printer</li>
+                    <li>Perfect for Home</li>
+                    <li>Print, copy, scan, wireless</li>
+                    <li>Print speed up to 12 ppm (black) and 7 ppm (color)</li>
+                    <li>Apple AirPrint™</li>
+                    <li>Google Cloud Print™</li>
+                    <li>HP ePrint</li>
+                    <li>Mopria™, USB, Wi-Fi</li>
+                    <li>Print Anywhere</li>
+                </ul>
+                <div class="price">₹16,999</div>
+                <a href="cart.html" class="add-to-cart-btn">Add to Cart</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <h5>©2025 HP Development Company, L.P. The information contained herein is subject to change without notice.</h5>
+    </footer>
+</body>
